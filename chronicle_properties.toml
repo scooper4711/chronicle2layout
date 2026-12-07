@@ -407,6 +407,16 @@ parent = "pfs2.printables-layout-p0"
 description = "Printables Sanctioning"
 default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/Paizo+Printables+Sanctioning.pdf"
 
+# Adventure Pack chronicles (Creep Season onward). Extracted by hand from the
+# second-to-last page of each pack, as P<season>-<pack>-<Name>Chronicle.pdf.
+
+[[rules]]
+pattern = 'pfs2/printables/P(3)-(\d)-(\S+)Chronicle\.pdf$'
+id = "pfs2.p$1-$2"
+parent = "pfs2.printables-layout-p3"
+description = "Printables $1-$2 ${~3}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/P$1-$2-$3Chronicle.pdf"
+
 # =========================================================================
 # SFS2 — Starfinder Society Season 1
 # =========================================================================

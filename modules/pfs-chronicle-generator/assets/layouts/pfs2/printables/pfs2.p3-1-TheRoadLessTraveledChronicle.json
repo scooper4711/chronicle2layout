@@ -1,0 +1,61 @@
+{
+  "id": "pfs2.p3-1",
+  "parent": "pfs2.printables-layout-p3",
+  "description": "Printables 3-1 The Road Less Traveled",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/P3-1-TheRoadLessTraveledChronicle.pdf",
+  "parameters": {
+    "Items": {
+      "strikeout_item_lines": {
+        "type": "choice",
+        "description": "Item line text to be struck out",
+        "choices": [
+          "minor healing potion (level 1, 4 gp; Pathfinder GM Core 259)",
+          "minor oil of unlife (level 1, 4 gp; GM Core 258)"
+        ],
+        "example": "minor healing potion (level 1, 4 gp; Pathfinder GM Core 259)"
+      }
+    }
+  },
+  "presets": {
+    "strikeout_item": {
+      "canvas": "items",
+      "color": "black",
+      "x": 0.5,
+      "x2": 95
+    },
+    "item.line.minor_healing_potion_level_1_4_gp;_Pathfinder_GM_C": {
+      "y": 7.8,
+      "y2": 18.0
+    },
+    "item.line.minor_oil_of_unlife_level_1_4_gp;_GM_Core_258": {
+      "y": 19.0,
+      "y2": 23.6
+    }
+  },
+  "content": [
+    {
+      "type": "choice",
+      "choices": "param:strikeout_item_lines",
+      "content": {
+        "minor healing potion (level 1, 4 gp; Pathfinder GM Core 259)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.minor_healing_potion_level_1_4_gp;_Pathfinder_GM_C"
+            ]
+          }
+        ],
+        "minor oil of unlife (level 1, 4 gp; GM Core 258)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.minor_oil_of_unlife_level_1_4_gp;_GM_Core_258"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
