@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s1-21",
-  "parent": "sfs2.season1-layout-s1-00",
+  "parent": "sfs2.season1-layout-s1-21",
   "description": "1-21 Breaching the Wreck",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-21-BreachingtheWreckChronicle.pdf",
   "parameters": {
@@ -26,27 +26,27 @@
     },
     "checkbox.saved": {
       "x": 51.78,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 53.91,
-      "y2": 52.463
+      "y2": 45.425
     },
     "checkbox.failed_to_save_a_clangit_gremlin_named_Korrik_from": {
       "x": 62.602,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 64.732,
-      "y2": 52.463
+      "y2": 45.425
     },
     "checkbox.killed": {
       "x": 49.454,
-      "y": 53.507,
+      "y": 46.329,
       "x2": 51.585,
-      "y2": 65.561
+      "y2": 56.766
     },
     "checkbox.freed_an_anchored_dimensional": {
       "x": 59.95,
-      "y": 53.507,
+      "y": 46.329,
       "x2": 62.08,
-      "y2": 65.561
+      "y2": 56.766
     }
   },
   "content": [

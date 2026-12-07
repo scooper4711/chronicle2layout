@@ -1,0 +1,89 @@
+{
+  "id": "pfs2.s7-22",
+  "parent": "pfs2.season7-layout-s7-00",
+  "description": "7-22 The Handmaidens Gaze",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/season7/7-22-TheHandmaidensGazeChronicle.pdf",
+  "parameters": {
+    "Items": {
+      "strikeout_item_lines": {
+        "type": "choice",
+        "description": "Item line text to be struck out",
+        "choices": [
+          "greater resilient rune (level 14, 3,440 gp; GM Core 226)",
+          "hellfire boots (level 13, 3,000 gp; GM Core 290)",
+          "standard-grade alloy orb (level 8, 80 gp; GM Core 263)",
+          "silver salve (level 2, 6 gp; GM Core 251)"
+        ],
+        "example": "greater resilient rune (level 14, 3,440 gp; GM Core 226)"
+      }
+    }
+  },
+  "presets": {
+    "strikeout_item": {
+      "canvas": "items",
+      "color": "black",
+      "x": 0.5,
+      "x2": 95
+    },
+    "item.line.greater_resilient_rune_level_14_3440_gp;_GM_Core_2": {
+      "y": 7.8,
+      "y2": 12.4
+    },
+    "item.line.hellfire_boots_level_13_3000_gp;_GM_Core_290": {
+      "y": 13.4,
+      "y2": 18.0
+    },
+    "item.line.standard-grade_alloy_orb_level_8_80_gp;_GM_Core_26": {
+      "y": 19.0,
+      "y2": 23.6
+    },
+    "item.line.silver_salve_level_2_6_gp;_GM_Core_251": {
+      "y": 24.6,
+      "y2": 29.2
+    }
+  },
+  "content": [
+    {
+      "type": "choice",
+      "choices": "param:strikeout_item_lines",
+      "content": {
+        "greater resilient rune (level 14, 3,440 gp; GM Core 226)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.greater_resilient_rune_level_14_3440_gp;_GM_Core_2"
+            ]
+          }
+        ],
+        "hellfire boots (level 13, 3,000 gp; GM Core 290)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.hellfire_boots_level_13_3000_gp;_GM_Core_290"
+            ]
+          }
+        ],
+        "standard-grade alloy orb (level 8, 80 gp; GM Core 263)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.standard-grade_alloy_orb_level_8_80_gp;_GM_Core_26"
+            ]
+          }
+        ],
+        "silver salve (level 2, 6 gp; GM Core 251)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.silver_salve_level_2_6_gp;_GM_Core_251"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

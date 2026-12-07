@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s1-24",
-  "parent": "sfs2.season1-layout-s1-00",
+  "parent": "sfs2.season1-layout-s1-21",
   "description": "1-24 Final Gambit Part One",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-24-FinalGambitPartOneChronicle.pdf",
   "parameters": {
@@ -25,21 +25,21 @@
     },
     "checkbox.Tade": {
       "x": 68.843,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 70.974,
-      "y2": 52.463
+      "y2": 45.425
     },
     "checkbox.Gremmik_Integrated": {
       "x": 77.12,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 79.251,
-      "y2": 52.463
+      "y2": 45.425
     },
     "checkbox.neither": {
       "x": 4.354,
-      "y": 53.507,
+      "y": 46.329,
       "x2": 6.484,
-      "y2": 65.561
+      "y2": 56.766
     }
   },
   "content": [

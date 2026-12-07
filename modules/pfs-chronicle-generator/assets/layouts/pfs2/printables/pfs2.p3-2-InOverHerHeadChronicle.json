@@ -1,0 +1,47 @@
+{
+  "id": "pfs2.p3-2",
+  "parent": "pfs2.printables-layout-p3",
+  "description": "Printables 3-2 In Over Her Head",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/P3-2-InOverHerHeadChronicle.pdf",
+  "parameters": {
+    "Items": {
+      "strikeout_item_lines": {
+        "type": "choice",
+        "description": "Item line text to be struck out",
+        "choices": [
+          "Downburst, +1 striking fearsome longsword (level 5, 225 gp)"
+        ],
+        "example": "Downburst, +1 striking fearsome longsword (level 5, 225 gp)"
+      }
+    }
+  },
+  "presets": {
+    "strikeout_item": {
+      "canvas": "items",
+      "color": "black",
+      "x": 0.5,
+      "x2": 95
+    },
+    "item.line.Downburst_+1_striking_fearsome_longsword_level_5_2": {
+      "y": 7.8,
+      "y2": 18.0
+    }
+  },
+  "content": [
+    {
+      "type": "choice",
+      "choices": "param:strikeout_item_lines",
+      "content": {
+        "Downburst, +1 striking fearsome longsword (level 5, 225 gp)": [
+          {
+            "type": "strikeout",
+            "presets": [
+              "strikeout_item",
+              "item.line.Downburst_+1_striking_fearsome_longsword_level_5_2"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

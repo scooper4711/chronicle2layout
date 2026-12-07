@@ -1,0 +1,64 @@
+{
+  "id": "pfs2.s6-99",
+  "parent": "pfs2.season6-layout-s6-00",
+  "description": "6-99 Under the Eye of the Mantis",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/season6/6-99-UndertheEyeoftheMantisChronicle.pdf",
+  "parameters": {
+    "Checkboxes": {
+      "summary_checkbox": {
+        "type": "choice",
+        "description": "Checkboxes in the adventure summary that should be selected",
+        "choices": [
+          "Rowan the Whispering",
+          "Sotroz the ghoul"
+        ],
+        "example": "Rowan the Whispering"
+      }
+    }
+  },
+  "presets": {
+    "checkbox": {
+      "canvas": "summary",
+      "color": "black",
+      "size": 1
+    },
+    "checkbox.Rowan_the_Whispering": {
+      "x": 8.164,
+      "y": 35.329,
+      "x2": 9.677,
+      "y2": 44.309
+    },
+    "checkbox.Sotroz_the_ghoul": {
+      "x": 29.829,
+      "y": 35.329,
+      "x2": 31.342,
+      "y2": 44.309
+    }
+  },
+  "content": [
+    {
+      "type": "choice",
+      "choices": "param:summary_checkbox",
+      "content": {
+        "Rowan the Whispering": [
+          {
+            "type": "checkbox",
+            "presets": [
+              "checkbox",
+              "checkbox.Rowan_the_Whispering"
+            ]
+          }
+        ],
+        "Sotroz the ghoul": [
+          {
+            "type": "checkbox",
+            "presets": [
+              "checkbox",
+              "checkbox.Sotroz_the_ghoul"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
