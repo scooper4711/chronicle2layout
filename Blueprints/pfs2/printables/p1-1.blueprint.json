@@ -1,0 +1,22 @@
+{
+  "id": "pfs2.p1-1",
+  "parent": "pfs2.printables-layout-p0",
+  "description": "Printables 1-1 Fishing for Trouble",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/Paizo+Printables+Sanctioning.pdf",
+  "fields": [
+    {
+      "name": "adventure_name",
+      "value": "Hellfire Crisis 1-1: Fishing for Trouble",
+      "type": "text",
+      "canvas": "summary",
+      "align": "LB",
+      "left": 22.7,
+      "styles": [
+        "defaultfont"
+      ],
+      "right": 60.7,
+      "bottom": 29.1
+    }
+  ],
+  "canvases": []
+}

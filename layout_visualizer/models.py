@@ -54,7 +54,7 @@ class DataContentEntry:
     resolved text to render (already converted to string).
 
     Attributes:
-        param_name: The parameter name (from ``param:xxx``).
+        param_name: The parameter name (from ``param:xxx``); empty for static text.
         example_value: The example text to render (string).
         entry_type: Content type (``text`` or ``multiline``).
         canvas: Canvas region name.

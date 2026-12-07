@@ -564,6 +564,28 @@ class TestExampleValueLoading:
         assert entries == []
         assert "name" in caplog.text
 
+    def _load_single_value(self, tmp_path: Path, value: object) -> list:
+        """Load a layout whose only content is a text entry with ``value``."""
+        tmp_path.mkdir(parents=True, exist_ok=True)
+        path, index = TestLoadDataContent()._write_single_layout(
+            tmp_path,
+            parameters={},
+            content=[{"value": value, "type": "text", "canvas": "page", "x": 0, "y": 0, "x2": 50, "y2": 10}],
+        )
+        entries, _, _, _, _, _ = load_data_content(path, index)
+        return entries
+
+    def test_static_value_renders_as_written(self, tmp_path: Path) -> None:
+        """A value without the ``param:`` prefix is static text, rendered as is."""
+        entries = self._load_single_value(tmp_path, "Hellfire Crisis 1-1: Fishing for Trouble")
+
+        assert [(e.param_name, e.example_value) for e in entries] == [("", "Hellfire Crisis 1-1: Fishing for Trouble")]
+
+    def test_empty_or_non_string_value_is_skipped(self, tmp_path: Path) -> None:
+        """An empty string or a non-string value renders nothing."""
+        assert self._load_single_value(tmp_path / "empty", "") == []
+        assert self._load_single_value(tmp_path / "number", 42) == []
+
 
 # ---------------------------------------------------------------------------
 # Edge cases

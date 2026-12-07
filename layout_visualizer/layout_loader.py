@@ -521,6 +521,30 @@ def _lookup_example_value(
     return str(param_def["example"])
 
 
+def _resolve_data_text(value: object, parameters: dict[str, dict]) -> tuple[str, str] | None:
+    """Resolve a content value to ``(param_name, text)`` for data mode.
+
+    A ``param:<name>`` value renders its parameter's example; any other
+    non-empty string is static text that renders as written (as the
+    chronicle generator does), with an empty parameter name.
+
+    Args:
+        value: The entry's ``value`` property.
+        parameters: Merged parameter groups from the inheritance chain.
+
+    Returns:
+        The parameter name and text to render, or ``None`` when there is
+        nothing to render.
+    """
+    if not isinstance(value, str) or not value:
+        return None
+    if not value.startswith("param:"):
+        return "", value
+    param_name = value[6:]
+    example_value = _lookup_example_value(param_name, parameters)
+    return None if example_value is None else (param_name, example_value)
+
+
 def _build_data_content_entry(
     resolved: dict,
     entry_type: str,
@@ -637,15 +661,11 @@ def _extract_data_entries(
         if not canvas_name or canvas_name not in canvases:
             continue
 
-        value = resolved.get("value", "")
-        if not isinstance(value, str) or not value.startswith("param:"):
+        text = _resolve_data_text(resolved.get("value", ""), parameters)
+        if text is None:
             continue
 
-        param_name = value[6:]
-        example_value = _lookup_example_value(param_name, parameters)
-        if example_value is None:
-            continue
-
+        param_name, example_value = text
         entries.append(
             _build_data_content_entry(resolved, entry_type, param_name, example_value),
         )
