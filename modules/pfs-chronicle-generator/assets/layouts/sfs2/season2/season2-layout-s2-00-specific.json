@@ -134,7 +134,7 @@
     },
     "notes": {
       "x": 0.0,
-      "y": 33.5,
+      "y": 83.5,
       "x2": 79.7,
       "y2": 89.7,
       "parent": "main"
@@ -258,6 +258,19 @@
       "font": "Helvetica",
       "fontsize": 11,
       "align": "CB"
+    },
+    {
+      "value": "param:notes",
+      "type": "multiline",
+      "canvas": "notes",
+      "x": 2.4,
+      "y": 0.0,
+      "x2": 97.6,
+      "y2": 100.0,
+      "font": "Helvetica",
+      "fontsize": 10,
+      "align": "LB",
+      "lines": 3
     }
   ]
 }

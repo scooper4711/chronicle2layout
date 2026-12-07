@@ -437,13 +437,21 @@ parent = "sfs2.season1-layout-s1-03"
 description = "1-$1 ${~2}"
 default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-$1-$2Chronicle.pdf"
 
-# 1-04, 1-12 — shared BOONS/NOTES position
+# 1-04 — unique BOONS/NOTES position
 [[rules]]
-pattern = 'sfs2/season1/1-(04|12)-(\S+)Chronicle\.pdf$'
-id = "sfs2.s1-$1"
+pattern = 'sfs2/season1/1-04-(\S+)Chronicle\.pdf$'
+id = "sfs2.s1-04"
 parent = "sfs2.season1-layout-s1-04"
-description = "1-$1 ${~2}"
-default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-$1-$2Chronicle.pdf"
+description = "1-04 ${~1}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-04-$1Chronicle.pdf"
+
+# 1-12 — like 1-04, but one fewer Notes row (its PDF has no detectable lines)
+[[rules]]
+pattern = 'sfs2/season1/1-12-(\S+)Chronicle\.pdf$'
+id = "sfs2.s1-12"
+parent = "sfs2.season1-layout-s1-12"
+description = "1-12 ${~1}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-12-$1Chronicle.pdf"
 
 # 1-05, 1-07, 1-13 — shared BOONS/NOTES position
 [[rules]]
@@ -493,6 +501,30 @@ parent = "sfs2.season1-layout-s1-17"
 description = "1-17 ${~1}"
 default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-17-$1Chronicle.pdf"
 
+# 1-20 — no Notes section (Boons run down to the GM box)
+[[rules]]
+pattern = 'sfs2/season1/1-20-(\S+)Chronicle\.pdf$'
+id = "sfs2.s1-20"
+parent = "sfs2.season1-layout-s1-20"
+description = "1-20 ${~1}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-20-$1Chronicle.pdf"
+
+# 1-21 to 1-25 — shared 5-row Notes position
+[[rules]]
+pattern = 'sfs2/season1/1-(2[1-5])-(\S+)Chronicle\.pdf$'
+id = "sfs2.s1-$1"
+parent = "sfs2.season1-layout-s1-21"
+description = "1-$1 ${~2}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-$1-$2Chronicle.pdf"
+
+# 1-26 — 4-row Notes position
+[[rules]]
+pattern = 'sfs2/season1/1-26-(\S+)Chronicle\.pdf$'
+id = "sfs2.s1-26"
+parent = "sfs2.season1-layout-s1-26"
+description = "1-26 ${~1}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-26-$1Chronicle.pdf"
+
 # Catch-all for future SFS2 Season 1 chronicles (defaults to s1-00)
 [[rules]]
 pattern = 'sfs2/season1/1-(\d+)-(\S+)Chronicle\.pdf$'
@@ -504,7 +536,8 @@ default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/
 # =========================================================================
 # SFS2 — Starfinder Society Season 2
 # =========================================================================
-# 2-00 has a unique layout; the rest share a single catch-all.
+# 2-00 has a unique layout; 2-06 and 2-07 have only 2 Notes rows; the rest
+# share a single catch-all (5 Notes rows).
 
 [[rules]]
 pattern = 'sfs2/season2/2-00-(\S+)Chronicle\.pdf$'
@@ -512,6 +545,14 @@ id = "sfs2.s2-00"
 parent = "sfs2.season2-layout-s2-00-specific"
 description = "2-00 ${~1}"
 default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season2/2-00-$1Chronicle.pdf"
+
+# 2-06, 2-07 — 2-row Notes position
+[[rules]]
+pattern = 'sfs2/season2/2-(0[67])-(\S+)Chronicle\.pdf$'
+id = "sfs2.s2-$1"
+parent = "sfs2.season2-layout-s2-06"
+description = "2-$1 ${~2}"
+default_chronicle_location = "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season2/2-$1-$2Chronicle.pdf"
 
 [[rules]]
 pattern = 'sfs2/season2/2-(\d+)-(\S+)Chronicle\.pdf$'

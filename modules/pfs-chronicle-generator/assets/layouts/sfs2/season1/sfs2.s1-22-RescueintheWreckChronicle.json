@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s1-22",
-  "parent": "sfs2.season1-layout-s1-00",
+  "parent": "sfs2.season1-layout-s1-21",
   "description": "1-22 Rescuein the Wreck",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-22-RescueintheWreckChronicle.pdf",
   "parameters": {
@@ -24,15 +24,15 @@
     },
     "checkbox.you_captured_and_cured": {
       "x": 22.007,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 24.137,
-      "y2": 52.463
+      "y2": 45.425
     },
     "checkbox.you_were_unable_to_save": {
       "x": 48.131,
-      "y": 40.409,
+      "y": 34.989,
       "x2": 50.261,
-      "y2": 52.463
+      "y2": 45.425
     }
   },
   "content": [

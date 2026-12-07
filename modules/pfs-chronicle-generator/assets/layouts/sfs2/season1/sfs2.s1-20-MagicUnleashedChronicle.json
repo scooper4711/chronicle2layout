@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s1-20",
-  "parent": "sfs2.season1-layout-s1-00",
+  "parent": "sfs2.season1-layout-s1-20",
   "description": "1-20 Magic Unleashed",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-20-MagicUnleashedChronicle.pdf",
   "parameters": {
@@ -13,7 +13,8 @@
           "failed to save Snyllen Alder from thermatrods",
           "impressed",
           "failed to impress Jax",
-          "disabled the nexus seed and secured your sector"
+          "disabled the nexus seed and secured your sector",
+          "required someone else to disable the nexus seed and finish securing your sector"
         ],
         "example": "saved"
       }
@@ -27,33 +28,39 @@
     },
     "checkbox.saved": {
       "x": 66.476,
-      "y": 27.311,
+      "y": 23.94,
       "x2": 68.607,
-      "y2": 39.365
+      "y2": 34.505
     },
     "checkbox.failed_to_save_Snyllen_Alder_from_thermatrods": {
       "x": 77.184,
-      "y": 27.311,
+      "y": 23.94,
       "x2": 79.315,
-      "y2": 39.365
+      "y2": 34.505
     },
     "checkbox.impressed": {
       "x": 31.837,
-      "y": 40.409,
+      "y": 35.421,
       "x2": 33.968,
-      "y2": 52.463
+      "y2": 45.986
     },
     "checkbox.failed_to_impress_Jax": {
       "x": 46.987,
-      "y": 40.409,
+      "y": 35.421,
       "x2": 49.117,
-      "y2": 52.463
+      "y2": 45.986
     },
     "checkbox.disabled_the_nexus_seed_and_secured_your_sector": {
       "x": 49.841,
-      "y": 79.703,
+      "y": 69.863,
       "x2": 51.971,
-      "y2": 91.757
+      "y2": 80.429
+    },
+    "checkbox.required_someone_else_to_disable_the_nexus_seed_an": {
+      "x": 1.544,
+      "y": 81.344,
+      "x2": 3.674,
+      "y2": 91.91
     }
   },
   "content": [
@@ -103,6 +110,15 @@
             "presets": [
               "checkbox",
               "checkbox.disabled_the_nexus_seed_and_secured_your_sector"
+            ]
+          }
+        ],
+        "required someone else to disable the nexus seed and finish securing your sector": [
+          {
+            "type": "checkbox",
+            "presets": [
+              "checkbox",
+              "checkbox.required_someone_else_to_disable_the_nexus_seed_an"
             ]
           }
         ]

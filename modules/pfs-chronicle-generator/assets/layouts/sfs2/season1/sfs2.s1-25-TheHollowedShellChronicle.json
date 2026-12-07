@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s1-25",
-  "parent": "sfs2.season1-layout-s1-00",
+  "parent": "sfs2.season1-layout-s1-21",
   "description": "1-25 The Hollowed Shell",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season1/1-25-TheHollowedShellChronicle.pdf",
   "parameters": {
@@ -33,27 +33,27 @@
     },
     "checkbox.saved": {
       "x": 38.717,
-      "y": 27.311,
+      "y": 23.648,
       "x2": 40.848,
-      "y2": 39.365
+      "y2": 34.084
     },
     "checkbox.failed_to_save_a_Xenowarden_named_Sirina_Weftroot": {
       "x": 49.695,
-      "y": 27.311,
+      "y": 23.648,
       "x2": 51.826,
-      "y2": 39.365
+      "y2": 34.084
     },
     "checkbox.killed_the_Caretaker": {
       "x": 45.182,
-      "y": 66.605,
+      "y": 57.67,
       "x2": 47.312,
-      "y2": 78.659
+      "y2": 68.107
     },
     "checkbox.brought_the_Caretaker_back_to_Absalom_Station": {
       "x": 71.842,
-      "y": 66.605,
+      "y": 57.67,
       "x2": 73.972,
-      "y2": 78.659
+      "y2": 68.107
     }
   },
   "content": [
@@ -104,9 +104,9 @@
       "type": "text",
       "canvas": "summary",
       "x": 13.5,
-      "y": 41.4,
+      "y": 35.8,
       "x2": 17.1,
-      "y2": 52.3,
+      "y2": 45.3,
       "font": "Helvetica",
       "fontsize": 9,
       "align": "LB"

@@ -1,6 +1,6 @@
 {
   "id": "sfs2.s2-06",
-  "parent": "sfs2.season2-layout-s2-00",
+  "parent": "sfs2.season2-layout-s2-06",
   "description": "2-06 An Inside Job",
   "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/sfs2/season2/2-06-AnInsideJobChronicle.pdf",
   "parameters": {
@@ -31,15 +31,15 @@
     },
     "checkbox.adopted_a_pet_____________________": {
       "x": 6.92,
-      "y": 21.077,
+      "y": 36.587,
       "x2": 9.051,
-      "y2": 30.379
+      "y2": 52.734
     },
     "checkbox.owe_a_favor_to_the_Spikesworn": {
       "x": 46.027,
-      "y": 21.077,
+      "y": 36.587,
       "x2": 48.157,
-      "y2": 30.379
+      "y2": 52.734
     }
   },
   "content": [
@@ -72,9 +72,9 @@
       "type": "text",
       "canvas": "summary",
       "x": 24.1,
-      "y": 21.8,
+      "y": 37.9,
       "x2": 41.6,
-      "y2": 30.2,
+      "y2": 52.5,
       "font": "Helvetica",
       "fontsize": 9,
       "align": "LB"

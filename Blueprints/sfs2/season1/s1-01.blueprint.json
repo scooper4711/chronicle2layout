@@ -128,6 +128,22 @@
       "left": "@h_rule[7].left+2em",
       "right": "@h_rule[7].right-1em",
       "bottom": "@h_rule[7].top"
+    },
+    {
+      "name": "notes",
+      "param": "notes",
+      "type": "multiline",
+      "canvas": "notes",
+      "styles": [
+        "defaultfont"
+      ],
+      "fontsize": 10,
+      "lines": 6,
+      "align": "LB",
+      "left": "notes.left+1em",
+      "right": "notes.right-1em",
+      "top": "notes.top",
+      "bottom": "notes.bottom"
     }
   ],
   "canvases": [
