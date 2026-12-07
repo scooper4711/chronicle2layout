@@ -8,19 +8,6 @@
   ],
   "fields": [
     {
-      "name": "adventure",
-      "param": "adventure",
-      "type": "text",
-      "canvas": "summary",
-      "align": "LB",
-      "left": 22.7,
-      "styles": [
-        "defaultfont"
-      ],
-      "right": 60.7,
-      "bottom": 29.4
-    },
-    {
       "name": "event",
       "param": "event",
       "type": "text",

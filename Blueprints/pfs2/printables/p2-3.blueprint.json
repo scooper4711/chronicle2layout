@@ -1,0 +1,22 @@
+{
+  "id": "pfs2.p2-3",
+  "parent": "pfs2.printables-layout-p0",
+  "description": "Printables 2-3 In the Deep",
+  "defaultChronicleLocation": "modules/pfs-chronicle-generator/assets/chronicles/pfs2/printables/Paizo+Printables+Sanctioning.pdf",
+  "fields": [
+    {
+      "name": "adventure_name",
+      "value": "Over the Waves 2-3: In the Deep",
+      "type": "text",
+      "canvas": "summary",
+      "align": "LB",
+      "left": 22.7,
+      "styles": [
+        "defaultfont"
+      ],
+      "right": 60.7,
+      "bottom": 29.1
+    }
+  ],
+  "canvases": []
+}
