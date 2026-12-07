@@ -38,6 +38,10 @@ Thumbs.db
 /Legacy_Layouts
 /PFS
 /SFS
+
+# Chronicle PDFs are tracked in the sibling pfs-chronicle-generator repo, which
+# packages them (Community Use Policy). Ignored here to avoid a second copy;
+# chronicle_extractor can regenerate them.
 modules/pfs-chronicle-generator/assets/chronicles/
 
 # Scratch files
